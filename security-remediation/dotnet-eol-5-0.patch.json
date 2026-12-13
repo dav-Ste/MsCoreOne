@@ -1,70 +1,70 @@
 {
   "schema": "dnsa-framework-upgrade-v2",
-  "sourceSha": "b6dc4f975e7dbe89e9da97edf268b9cb149bdb236c0f1100313732632bac5987",
+  "sourceSha": "3851264f023c88593dc8499971cd125017aded5017cff2701d4671696a352c0b",
   "approvalPolicy": "remediation-approval-v2",
   "plan": {
     "ecosystem": ".NET",
     "packageId": "TargetFramework",
-    "fromVersion": "6.0",
-    "toVersion": "7.0",
+    "fromVersion": "7.0",
+    "toVersion": "8.0",
     "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj",
     "advisoryId": "DOTNET-EOL-5-0",
-    "stage": 2,
+    "stage": 3,
     "stageCount": 5,
-    "support": "Bridge",
+    "support": "LTS bridge",
     "isFinalTarget": false
   },
   "packageChanges": [
     {
       "packageId": "Microsoft.AspNetCore.Identity.UI",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
     },
     {
       "packageId": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
     },
     {
       "packageId": "Microsoft.AspNetCore.Mvc.Testing",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj"
     },
     {
       "packageId": "Microsoft.AspNetCore.SpaServices.Extensions",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
     },
     {
       "packageId": "Microsoft.Extensions.Caching.StackExchangeRedis",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj"
     },
     {
       "packageId": "Microsoft.Extensions.Diagnostics.HealthChecks",
-      "fromVersion": "6.0.36",
-      "toVersion": "7.0.20",
+      "fromVersion": "7.0.20",
+      "toVersion": "8.0.34",
       "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
     }
   ],
   "projectChanges": [
-    "src/MsCoreOne.Api/MsCoreOne.Api.csproj: net6.0 \u2192 net7.0",
-    "src/MsCoreOne.Application/MsCoreOne.Application.csproj: net6.0 \u2192 net7.0",
-    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj: net6.0 \u2192 net7.0",
-    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj: net6.0 \u2192 net7.0",
-    "src/Services/Catalog/Catalog.API/Catalog.API.csproj: net6.0 \u2192 net7.0",
-    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj: net6.0 \u2192 net7.0"
+    "src/MsCoreOne.Api/MsCoreOne.Api.csproj: net7.0 \u2192 net8.0",
+    "src/MsCoreOne.Application/MsCoreOne.Application.csproj: net7.0 \u2192 net8.0",
+    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj: net7.0 \u2192 net8.0",
+    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj: net7.0 \u2192 net8.0",
+    "src/Services/Catalog/Catalog.API/Catalog.API.csproj: net7.0 \u2192 net8.0",
+    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj: net7.0 \u2192 net8.0"
   ],
   "frameworkFileChanges": [],
   "alignmentNotes": [
-    "Microsoft.AspNetCore.Http.Features: no stable 7.x version is published; left at 3.1.5.",
-    "Microsoft.AspNetCore.Mvc.Versioning: no stable 7.x version is published; left at 4.1.1.",
-    "Microsoft.AspNetCore.Mvc.Versioning.ApiExplorer: no stable 7.x version is published; left at 4.1.1."
+    "Microsoft.AspNetCore.Http.Features: no stable 8.x version is published; left at 3.1.5.",
+    "Microsoft.AspNetCore.Mvc.Versioning: no stable 8.x version is published; left at 4.1.1.",
+    "Microsoft.AspNetCore.Mvc.Versioning.ApiExplorer: no stable 8.x version is published; left at 4.1.1."
   ],
   "verification": {
     "required": true,
@@ -78,11 +78,11 @@
     ]
   },
   "files": {
-    "src/MsCoreOne.Api/MsCoreOne.Api.csproj": "d17d1e0fd1ed4b4b4bf7c8cf1c4341f64669eca9e14c62b1793c117c214e54f1",
-    "src/MsCoreOne.Application/MsCoreOne.Application.csproj": "def3064924f04ae00a72c40a864006d1a43159b07020098851aa2ad7848acc6c",
-    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj": "6361b60ee9e92b6780f57db6f7c88a8ade27eae072c53673a63077106a41d994",
-    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj": "c973c818a98c6b7560e5218e0f5d2a2d7b12229b34e38415acdfaecf57f9c0fa",
-    "src/Services/Catalog/Catalog.API/Catalog.API.csproj": "69c165f031e9210d8b464b1a747d3449743cf8748498073b51b658d3acf1b1af",
-    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj": "2300939e2a14f120a1d0ea3fbe3ccb94798a2ba660370bb9dc3b06b6ee1bf25d"
+    "src/MsCoreOne.Api/MsCoreOne.Api.csproj": "4640a9da03529cce3344bf31f3719d092bd717e07cdeb92f8f273bb444e586b9",
+    "src/MsCoreOne.Application/MsCoreOne.Application.csproj": "6476d6a75b172bc3d3201a5f99136e32e9b62e82c8d57bad2f3be0eb21450db7",
+    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj": "db06aa75a6fda43def789e18e6dc810ce62f127c72c96d9dae4fe9533a1d062e",
+    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj": "1f8dcd6e3c4971187e6b4eb447c7a3289d39bb6b45b0c56ab8365f48cbb003a0",
+    "src/Services/Catalog/Catalog.API/Catalog.API.csproj": "813f09a8026e4f755ce276d795f181dae0acc2f7bc67739596924a0f775db9f4",
+    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj": "3cdeb00025bcc701ef55cf336d36eb48573d36cb83b9f9cbc750b47682e1ac48"
   }
 }
