@@ -1,0 +1,86 @@
+{
+  "schema": "dnsa-framework-upgrade-v2",
+  "sourceSha": "1b2589728958c2fda6c3b4d3cce154f9980c7b489d13b77a59980dcc17ab0dd0",
+  "approvalPolicy": "remediation-approval-v2",
+  "plan": {
+    "ecosystem": ".NET",
+    "packageId": "TargetFramework",
+    "fromVersion": "5.0",
+    "toVersion": "6.0",
+    "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj",
+    "advisoryId": "DOTNET-EOL-5-0",
+    "stage": 1,
+    "stageCount": 5,
+    "support": "LTS bridge",
+    "isFinalTarget": false
+  },
+  "packageChanges": [
+    {
+      "packageId": "Microsoft.AspNetCore.Identity.UI",
+      "fromVersion": "3.1.0",
+      "toVersion": "6.0.36",
+      "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
+    },
+    {
+      "packageId": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
+      "fromVersion": "3.1.5",
+      "toVersion": "6.0.36",
+      "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
+    },
+    {
+      "packageId": "Microsoft.AspNetCore.Mvc.Testing",
+      "fromVersion": "3.1.4",
+      "toVersion": "6.0.36",
+      "manifestPath": "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj"
+    },
+    {
+      "packageId": "Microsoft.AspNetCore.SpaServices.Extensions",
+      "fromVersion": "3.1.0",
+      "toVersion": "6.0.36",
+      "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
+    },
+    {
+      "packageId": "Microsoft.Extensions.Caching.StackExchangeRedis",
+      "fromVersion": "3.1.7",
+      "toVersion": "6.0.36",
+      "manifestPath": "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj"
+    },
+    {
+      "packageId": "Microsoft.Extensions.Diagnostics.HealthChecks",
+      "fromVersion": "5.0.7",
+      "toVersion": "6.0.36",
+      "manifestPath": "src/MsCoreOne.Api/MsCoreOne.Api.csproj"
+    }
+  ],
+  "projectChanges": [
+    "src/MsCoreOne.Api/MsCoreOne.Api.csproj: net5.0 \u2192 net6.0",
+    "src/MsCoreOne.Application/MsCoreOne.Application.csproj: net5.0 \u2192 net6.0",
+    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj: net5.0 \u2192 net6.0",
+    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj: net5.0 \u2192 net6.0",
+    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj: net5.0 \u2192 net6.0"
+  ],
+  "frameworkFileChanges": [],
+  "alignmentNotes": [
+    "Microsoft.AspNetCore.Http.Features: no stable 6.x version is published; left at 3.1.5.",
+    "Microsoft.AspNetCore.Mvc.Versioning: no stable 6.x version is published; left at 4.1.1.",
+    "Microsoft.AspNetCore.Mvc.Versioning.ApiExplorer: no stable 6.x version is published; left at 4.1.1."
+  ],
+  "verification": {
+    "required": true,
+    "gates": [
+      "Restore the repository at the approved base commit",
+      "Build the upgraded solution with the target framework",
+      "Run the repository\u0027s unit tests",
+      "Review warnings and compiler errors introduced by the stage",
+      "Run the local AI upgrade review",
+      "Rescan after merge and confirm the framework finding is closed"
+    ]
+  },
+  "files": {
+    "src/MsCoreOne.Api/MsCoreOne.Api.csproj": "fe1a0eb2c3068090b9699887425da6eaea37332d06c6423d3bbf39eb87000fc9",
+    "src/MsCoreOne.Application/MsCoreOne.Application.csproj": "b93c2506ca8bfb048102a141c14a03020e3895734478b16fbec6c2981fe50d8d",
+    "src/MsCoreOne.Domain/MsCoreOne.Domain.csproj": "a9d4a97f8d6837824f9fbd75c13276097e6e3a9943aaefaeabff608b86d029e0",
+    "src/MsCoreOne.Infrastructure/MsCoreOne.Infrastructure.csproj": "14eeca314dee431a503bc62b23271d52e9319748474dd90fc98b0f1455d959f2",
+    "tests/MsCoreOne.IntegrationTests/MsCoreOne.IntegrationTests.csproj": "bc9cb8b864f34abd66f87a9dd9ddb629b5a518c1ced6c31f2573fd65f0eeaf2d"
+  }
+}
